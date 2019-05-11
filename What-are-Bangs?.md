@@ -1,6 +1,6 @@
 # What are Bangs?
 
-Bangs are simply shortcuts that you can type and use inside your URL Bar by installing this extension. By doing so, you are able to be significanly more productive. You can expect 3 major advantages:
+Bangs are simply shortcuts that you can type and use inside your URL Bar by installing this extension. By doing so, you are able to be significantly more productive. You can expect 3 major advantages:
 
 - Easy accessibility of long Domains: _e.g._ Visit `https://stackoverflow.com` by typing `!so`
 - Simply search anything on the page directly from the URL bar: _e.g_ Searching an interesting book of Elon Musk on Amazon becomes easy by typing `!a Elon Musk book`
